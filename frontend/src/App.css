@@ -181,4 +181,20 @@
     right: 0;
     border-right-color: var(--border);
   }
+/* D-7 ~ D-DAY 점멸 효과 */
+@keyframes dday-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.dday-urgent {
+  animation: dday-blink 1.2s ease-in-out infinite;
+}
+
+/* '움직임 줄이기' 설정 시 점멸하지 않음 */
+@media (prefers-reduced-motion: reduce) {
+  .dday-urgent {
+    animation: none;
+  }
+}
 }
